@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Archivo+Black&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Lilita+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Syne:wght@400..800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Source Sans 3", sans-serif;
+}
+body{
+    background-color: #181061;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+main{
+    display: flex;
+    flex-direction: column;  
+    align-items: center;
+    justify-content: center;
+    margin: auto; 
+    gap: 6rem;
+    width: 60%;
+    height: 80vh;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 3rem;
+}
+nav{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    background-color:#1b278d;
+    padding: .5rem 1rem;
+    border-radius: 1rem;
+}
+h1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: white;
+    
+}
+#heartIcon{
+    background-image: linear-gradient(#fc6efd, #181061);
+    color: transparent;
+    background-clip: text;
+    font-size: 2rem;
+}
+#healthRange{
+    width: 15rem;
+}
+.letterDiv,.inputBtn{
+    width: 4rem;
+    height: 4rem;
+    background-color: gray;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+.letterDiv{
+    background-color: #1b278d;
+}
+
+.inputBtn:hover{
+    transform: scale(1.1);
+}
+
+#outputContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.inputBtn{
+    transition: all .2s;
+    background-color: #ffffff;
+    color: #26176f;
+    cursor: pointer;
+
+}
+
+#inputContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    
+}
+
+#successPopup{
+    position: fixed;
+    top: 0;
+    display:none;
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    flex-direction: column;
+}
+
+#successContainer{
+    width: 25rem;
+    padding: 1.3rem;
+    gap: 1rem;
+    box-shadow: 0px 0px 3px white;
+    color:white;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+input[type="button"]{
+    cursor: pointer;
+    padding: .6rem;
+    color: black;
+    border: none;
+    transition: transform .5s linear;
+    border: 1rem;
+    border-radius: 1rem;
+    font-size: 1rem;
+    width: 100%;
+}
+
+input[type="button"]:hover {
+    transform: scale(1.05);
+}
+
+
+#btnSuccessOk{
+    background-color:blue;
+    margin-top: 1rem;
+    width: 7rem;
+    color: white;
+    font-weight: 800;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordle</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="https://kit.fontawesome.com/1daa700264.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    <div id="container">
+        <header>
+            <h1>Wordle</h1>
+            <nav>
+                <input type="range" id="healthRange" min="0" disabled>
+                <i class="fa-solid fa-heart" id="heartIcon"></i>
+            </nav>
+        </header>
+        <main>
+            <h1>Guess the word</h1>
+            <div id="outputContainer">
+            </div>
+
+            <section id="inputContainer">
+                <div class="inputBtn">A</div>
+                <div class="inputBtn">B</div>
+                <div class="inputBtn">C</div>
+                <div class="inputBtn">D</div>
+                <div class="inputBtn">E</div>
+                <div class="inputBtn">F</div>
+                <div class="inputBtn">G</div>
+                <div class="inputBtn">H</div>
+                <div class="inputBtn">I</div>
+                <div class="inputBtn">J</div>
+                <div class="inputBtn">K</div>
+                <div class="inputBtn">L</div>
+                <div class="inputBtn">M</div>
+                <div class="inputBtn">N</div>
+                <div class="inputBtn">O</div>
+                <div class="inputBtn">P</div>
+                <div class="inputBtn">Q</div>
+                <div class="inputBtn">R</div>
+                <div class="inputBtn">S</div>
+                <div class="inputBtn">T</div>
+                <div class="inputBtn">U</div>
+                <div class="inputBtn">V</div>
+                <div class="inputBtn">W</div>
+                <div class="inputBtn">X</div>
+                <div class="inputBtn">Y</div>
+                <div class="inputBtn">Z</div>
+            </section>
+        </main>
+    </div>
+
+    <div id="successPopup">
+        <div id="successContainer">
+            <h1 id="popupMsg">Congratulation you won!!</h1>
+            <input type="button" value="Ok" id="btnSuccessOk">
+        </div>
+    </div>
+
+</body>
+</html>
